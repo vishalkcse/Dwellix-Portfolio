@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+:root {
+  --primary: #0f172a;
+  --accent: #f59e0b;
+  --bg: #f8fafc;
+  --text: #334155;
+  --text-muted: #64748b;
+  --glass: rgba(255, 255, 255, 0.7);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* --- STICKY FOOTER LAYOUT --- */
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* --- GLOBAL HEADINGS --- */
+h1, h2, h3 {
+  color: var(--primary-navy);
+  font-weight: 700;
+}
+
+.premium-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  color: var(--primary);
+}
+
+/* --- GLOBAL BUTTONS --- */
+button {
+  font-family: 'Outfit', sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* --- GLOBAL INPUTS --- */
+input, select, textarea {
+  font-family: 'Outfit', sans-serif;
+}
+
+h1, h2, h3, h4 {
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+a {
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+.footer {
+  background-color: var(--primary);
+  color: var(--bg);
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+> .login-warning {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px 20px;
+    background-color: #fff3cd;  /* light yellow */
+    border: 1px solid #ffeeba;  /* yellow border */
+    border-radius: 8px;
+    color: #856404;              /* dark yellow text */
+    font-size: 18px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(255, 193, 7, 0.5);
+    font-weight: 600;
+    /* Use same font as body */
+    font-family: inherit;
+  }
+  
+> .login-warning a {
+    color: #0056b3;              /* same blue as other links */
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+> .login-warning a:hover {
+    color: #003d80;              /* darker blue on hover */
+    text-decoration: underline;
+  }
