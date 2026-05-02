@@ -25,7 +25,7 @@ export default function AddProperty() {
     
     // Send data to backend API
     try {
-      const res = await fetch("/api/listing/create", {
+      const res = await fetch("https://dwellix-portfolio-1.onrender.com/api/listing/create", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

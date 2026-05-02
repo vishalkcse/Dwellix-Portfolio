@@ -13,7 +13,7 @@ export const AuthProvider = ({ children }) => {
   // 1. SIGNUP: Call the backend API
   const signup = async (userData) => {
     try {
-      const res = await fetch("/api/auth/signup", {
+      const res = await fetch("https://dwellix-portfolio-1.onrender.com/api/auth/signup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(userData),
@@ -29,7 +29,7 @@ export const AuthProvider = ({ children }) => {
   // 2. LOGIN: Call the backend API
   const login = async (credentials) => {
     try {
-      const res = await fetch("/api/auth/signin", {
+      const res = await fetch("https://dwellix-portfolio-1.onrender.com/api/auth/signin", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(credentials),

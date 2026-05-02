@@ -10,7 +10,7 @@ export default function AvailableProperties() {
 
   // Get all listings from backend when page loads
   useEffect(() => {
-    fetch("/api/listing/get")
+    fetch("https://dwellix-portfolio-1.onrender.com/api/listing/get")
       .then(res => res.json())
       .then(data => {
         setAllProperties(data);

@@ -14,7 +14,7 @@ export default function Profile() {
 
   useEffect(() => {
     if (user?.email) {
-      fetch(`/api/listing/user/${user.email}`)
+      fetch(`https://dwellix-portfolio-1.onrender.com/api/listing/user/${user.email}`)
         .then(res => res.json())
         .then(data => {
           setUserListings(data);
@@ -38,7 +38,7 @@ export default function Profile() {
 
   const handleUpdateAvatar = async (urlToSave = avatarUrl) => {
     try {
-      const res = await fetch(`/api/user/update/${user._id}`, {
+      const res = await fetch(`https://dwellix-portfolio-1.onrender.com/api/user/update/${user._id}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ avatar: urlToSave }),
@@ -60,7 +60,7 @@ export default function Profile() {
 
   const handleUpdateInfo = async () => {
     try {
-      const res = await fetch(`/api/user/update/${user._id}`, {
+      const res = await fetch(`https://dwellix-portfolio-1.onrender.com/api/user/update/${user._id}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ username: newUsername }),
@@ -81,7 +81,7 @@ export default function Profile() {
     setUserListings(prev => prev.filter(listing => listing._id !== id && listing.id !== id));
     
     try {
-      const res = await fetch(`/api/listing/delete/${id}`, { method: "DELETE" });
+      const res = await fetch(`https://dwellix-portfolio-1.onrender.com/api/listing/delete/${id}`, { method: "DELETE" });
       if (!res.ok) {
         // If it fails on server, we should probably handle it, but for a smooth instant UX we just swallow it or log it
         console.error("Error removing property from server.");

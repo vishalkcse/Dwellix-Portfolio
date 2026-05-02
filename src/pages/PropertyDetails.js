@@ -66,7 +66,7 @@ export default function PropertyDetails() {
   const [property, setProperty] = useState(null);
 
   useEffect(() => {
-    fetch("/api/listing/get")
+    fetch("https://dwellix-portfolio-1.onrender.com/api/listing/get")
       .then(res => res.json())
       .then(data => {
         const stored = JSON.parse(localStorage.getItem("properties")) || [];
