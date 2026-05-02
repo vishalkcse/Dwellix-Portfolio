@@ -3,11 +3,13 @@ import mongoose from "mongoose";
 import dotenv from "dotenv";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
+import cors from "cors";
 import { User, Property } from "./models.js";
 
 dotenv.config();
 const app = express();
 
+app.use(cors());
 // Set limit high for property photos (Base64 strings get very long)
 app.use(express.json({ limit: '50mb' }));
 app.use(express.urlencoded({ limit: '50mb', extended: true }));
