@@ -8,7 +8,7 @@ A modern real estate web application built with React.js that allows users to br
 
 🔗 **Frontend (Vercel):** [https://dwellix.vercel.app](https://dwellix.vercel.app)  
 🔗 **Backend (Render):** [https://dwellix-backend.onrender.com](https://dwellix-backend.onrender.com)  
-*(Update these with your actual deployed links)*
+
 
 ---
 
